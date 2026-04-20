@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurabh G. Pandey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="display:flex">
+    <div class="man">
+        <img src="assests/pngwing.com.png" alt="animate man">
+    </div>
+    <div class="profile_container">
+        <div class="pic_container">
+            <img class="pic" src="assests/pro_file.png" alt="profile Pic">
+        </div>
+            <h3 class="name">SAURABH G. PANDEY</h3>
+            <h4 class="degi">Software Developer | Tech & WeB </h4>
+            <h6 class="degi">Open to Internship Opportunities 🚀</h6>          
+    </div>
+    
+</div>
+    <div class="logo">
+        <a href="tel:+918355063538">
+            <img class="img" src="assests/phone-call.png" alt="call">
+        </a>
+    
+        <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
+            <img class="img" src="assests/gmail.png" alt="mail">
+        </a>
+    
+        <a href="#" onclick="sharePage(); return false;">
+            <img class="img" src="assests/share.png" alt="share">
+        </a>
+    
+        <a href="#" onclick="copyLink(); return false;">
+            <img class="img" src="assests/link.png" alt="copy link">
+        </a>
+    </div>
+
+    <div class="list">
+        <a href="https://wa.me/918355063538" target="_blank">
+            <div >
+                <img src="assests/whatsapp_color.png" alt=""> <p class="text">Whatsapp</p>
+            </div>
+        </a>
+        <a href="https://www.instagram.com/saurabhqaofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+            <div >
+                <img src="assests/instagram_color.png" alt=""> <p class="text">Instagram</p>
+            </div>
+        </a>
+        
+        <a href="" target="_blank">
+            <div>
+                <img src="assests/portfolio.png" alt=""> <p class="text">Portfolio</p>
+            </div>
+        </a>
+        
+        <a href="https://github.com/saurabhpandey-backend" target="_blank">
+            <div>
+                <img src="assests/github-sign.png" alt=""> <p class="text">GitHub</p>
+            </div>
+        </a>
+        <a href="https://www.linkedin.com/in/saurabh-g-pandey/" target="_blank">
+            <div>
+                <img src="assests/linkedin_color.png" alt=""> <p class="text">Linkedin</p>
+            </div>
+        </a>
+    </div>
+
+    
+
+
+    <script>
+        function copyLink() {
+            const link = window.location.href;
+        
+          navigator.clipboard.writeText(link)
+            .then(() => {
+              alert("Link copied!");
+            })
+            .catch(err => {
+              console.error("Error copying link: ", err);
+            });
+        }
+
+        function sharePage() {
+            if (navigator.share) {
+                navigator.share({
+                title: 'Saurabh Portfolio',
+                text: 'Check out my portfolio',
+                url: window.location.href
+                })
+                .then(() => console.log('Shared successfully'))
+                .catch((error) => console.log('Error sharing', error));
+            } else {
+                alert("Sharing not supported in this browser");
+            }
+        }
+        </script>
+    
+</body>
+</html>

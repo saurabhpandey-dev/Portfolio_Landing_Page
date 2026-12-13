@@ -1,104 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saurabh G. Pandey</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saurabh G. Pandey | Cloud & Networking</title>
+<meta name="description" content="Portfolio of Saurabh G. Pandey: MCA student focused on AWS, CCNA networking, Linux and DevOps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div style="display:flex">
-    <div class="man">
-        <img src="assests/pngwing.com.png" alt="animate man">
+<div class="glow" id="glow"></div>
+<div class="blob b1"></div><div class="blob b2"></div>
+
+<nav>
+  <div class="wrap bar">
+    <a href="#home" class="brand">Saurabh<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#labs">Labs</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#github">GitHub</a></li>
+      <li><a class="cta" href="#contact">Say hi</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="status"><span class="dot"></span> Open to internships</p>
+      <p class="hello">Hi, I'm <strong>Saurabh G. Pandey</strong></p>
+      <h1>Cloud &amp; networking,<br><em>learned by doing.</em></h1>
+      <p class="lead">MCA student from Varanasi, with two years of lab-management behind me. I'm building my way into <b>Cloud Engineering</b> and <b>DevOps</b> through AWS, CCNA and Linux.</p>
+      <div class="btns">
+        <a class="btn solid" href="#projects">See my work</a>
+        <a class="btn ghost" href="#contact">Let's talk</a>
+        <button class="btn icon" onclick="sharePage()" aria-label="Share">↗</button>
+      </div>
+      <p class="rotator">Currently into <span id="rot">AWS</span></p>
     </div>
-    <div class="profile_container">
-        <div class="pic_container">
-            <img class="pic" src="assests/pro_file.png" alt="profile Pic">
-        </div>
-            <h3 class="name">SAURABH G. PANDEY</h3>
-            <h4 class="degi">Software Developer | Tech & WeB </h4>
-            <h6 class="degi">Open to Internship Opportunities 🚀</h6>          
+    <div class="hero-art">
+      <div class="arch"><img src="assests\pro_file.png" alt="Saurabh G. Pandey"></div>
+      <span class="chip c1">☁ AWS</span>
+      <span class="chip c2">🌐 CCNA</span>
+      <span class="chip c3">🐧 Linux</span>
+      <span class="chip c4">⎇ Git</span>
     </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>EC2</span><span>IAM</span><span>S3</span><span>VPC</span><span>OSPF</span><span>NAT</span><span>DHCP</span><span>Subnetting</span><span>Lambda</span><span>RDS</span><span>Bash</span><span>Git</span>
+    <span>EC2</span><span>IAM</span><span>S3</span><span>VPC</span><span>OSPF</span><span>NAT</span><span>DHCP</span><span>Subnetting</span><span>Lambda</span><span>RDS</span><span>Bash</span><span>Git</span>
+  </div></div>
+</header>
+
+<!-- <section id="about"><div class="wrap">
+  <p class="eyebrow">About</p>
+  <h2>A learner who <em>likes to build.</em></h2>
+  <div class="about rv">
+    <div class="photo-card"><img src="assests/mypic.jpg" alt="Saurabh"><div class="tape">Varanasi, India</div></div>
+    <div class="about-text">
+      <p>I'm an <strong>MCA student</strong> who enjoys figuring out how things work behind the scenes: how a packet finds its way, how a server stays up when traffic spikes, how an app actually gets deployed.</p>
+      <p>I've studied <strong>AWS</strong> (EC2, IAM, S3, RDS, Lambda and more), <strong>CCNA networking</strong> (subnetting, OSPF, NAT, DHCP) and <strong>Linux, Git and Bash</strong>. That's my foundation for Cloud Engineering and DevOps. Programming is the supporting skill that ties it together.</p>
+      <p>Before this, I spent two years teaching Python and running a computer lab. It taught me patience, clear communication, and how to fix things when they break at the worst moment.</p>
+      <div class="facts"><span>📍 Varanasi</span><span>🎓 MCA @ KIT, AKTU</span><span>🎯 Cloud &amp; DevOps</span><span>🌍 Dreaming of Europe</span></div>
+    </div>
+  </div>
+</div></section> -->
+
+<section id="about"><div class="wrap">
+  <p class="eyebrow">About</p>
+  <h2>A learner who <em>likes to build.</em></h2>
+  <div class="about rv">
     
-</div>
-    <div class="logo">
-        <a href="tel:+918355063538">
-            <img class="img" src="assests/phone-call.png" alt="call">
-        </a>
-    
-        <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
-            <img class="img" src="assests/gmail.png" alt="mail">
-        </a>
-    
-        <a href="#" onclick="sharePage(); return false;">
-            <img class="img" src="assests/share.png" alt="share">
-        </a>
-    
-        <a href="#" onclick="copyLink(); return false;">
-            <img class="img" src="assests/link.png" alt="copy link">
-        </a>
+    <!-- Photo Stack (Card Counting Effect) -->
+    <div class="photo-stack" id="photoStack" title="Click to flip next photo">
+      <div class="photo-card">
+        <img src="assests/mypic.jpg" alt="Saurabh">
+        <div class="tape">Varanasi, India</div>
+      </div>
+      <div class="photo-card">
+        <img src="assests/pic3.jpg" alt="Lab Management">
+        <div class="tape">Lab In-Charge</div>
+      </div>
+      <div class="photo-card">
+        <img src="assests/pic7.jpg" alt="Campus Days">
+        <div class="tape">Campus Days</div>
+      </div>
+      <div class="photo-card">
+        <img src="assests/pic5.jpg" alt="Certificate of Appreciation" class="fit-contain">
+        <div class="tape">Bharat Innovation Conclave<br> BHU</div>
+      </div>
+      <div class="photo-card">
+        <img src="assests/pic2.jpg" alt="Proud KIT'ian">
+        <div class="tape">Proud KIT'ian</div>
+      </div>
+      <div class="photo-card">
+        <img src="assests/pic4.jpg" alt="Curious Mirzapur" class="fit-contain"">
+        <div class="tape">Curious Mirzapuri</div>
+      </div>
     </div>
 
-    <div class="list">
-        <a href="https://wa.me/918355063538" target="_blank">
-            <div >
-                <img src="assests/whatsapp_color.png" alt=""> <p class="text">Whatsapp</p>
-            </div>
-        </a>
-        <a href="https://www.instagram.com/saurabhqaofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
-            <div >
-                <img src="assests/instagram_color.png" alt=""> <p class="text">Instagram</p>
-            </div>
-        </a>
-        
-        <a href="" target="_blank">
-            <div>
-                <img src="assests/portfolio.png" alt=""> <p class="text">Portfolio</p>
-            </div>
-        </a>
-        
-        <a href="https://github.com/saurabhpandey-backend" target="_blank">
-            <div>
-                <img src="assests/github-sign.png" alt=""> <p class="text">GitHub</p>
-            </div>
-        </a>
-        <a href="https://www.linkedin.com/in/saurabh-g-pandey/" target="_blank">
-            <div>
-                <img src="assests/linkedin_color.png" alt=""> <p class="text">Linkedin</p>
-            </div>
-        </a>
+    <div class="about-text">
+      <p>I'm an <strong>MCA student</strong> who enjoys figuring out how things work behind the scenes: how a packet finds its way, how a server stays up when traffic spikes, how an app actually gets deployed.</p>
+      <p>I've studied <strong>AWS</strong> (EC2, IAM, S3, RDS, Lambda and more), <strong>CCNA networking</strong> (subnetting, OSPF, NAT, DHCP) and <strong>Linux, Git and Bash</strong>. That's my foundation for Cloud Engineering and DevOps. Programming is the supporting skill that ties it together.</p>
+      <p>Before this, I spent two years teaching Python and running a computer lab. It taught me patience, clear communication, and how to fix things when they break at the worst moment.</p>
+      <div class="facts"><span>📍 Varanasi</span><span>🎓 MCA @ KIT, AKTU</span><span>🎯 Cloud &amp; DevOps</span><span>🌍 Dreaming of Europe</span></div>
     </div>
+  </div>
+</div></section>
 
-    
+<section id="skills"><div class="wrap">
+  <p class="eyebrow">Skills</p>
+  <h2>What I <em>work with.</em></h2>
+  <div class="grid rv">
+    <div class="card wide"><h3>☁ AWS Cloud</h3><div class="pills"><span>EC2</span><span>IAM</span><span>AMI</span><span>EBS</span><span>ELB</span><span>Auto Scaling</span><span>S3</span><span>RDS</span><span>DynamoDB</span><span>Lambda</span></div></div>
+    <div class="card wide"><h3>🌐 Networking (CCNA)</h3><div class="pills"><span>OSI Model</span><span>TCP/IP</span><span>IP Addressing</span><span>Subnetting</span><span>IP Routing</span><span>OSPF</span><span>RIP</span><span>DHCP</span><span>DHCP Relay</span><span>FHRP</span><span>NAT</span><span>Switching</span></div></div>
+    <div class="card"><h3>🐧 Linux &amp; Version Control</h3><div class="pills"><span>Linux</span><span>Ubuntu</span><span>Bash</span><span>Git</span><span>Git CLI</span><span>GitHub</span><span>VS Code</span></div></div>
+    <div class="card"><h3>🌱 Currently Learning</h3><div class="pills"><span class="learn">Docker</span><span class="learn">DevOps tooling</span></div></div>
+    <div class="card"><h3>🤝 Professional</h3><div class="pills"><span>Lab Management</span><span>Training &amp; Mentoring</span><span>Technical Support</span><span>Troubleshooting</span><span>Problem Solving</span><span>Communication</span><span>Teamwork</span></div></div>
+    <div class="card"><h3>💻 Programming (supporting)</h3><div class="pills"><span>Python</span><span>SQL</span><span>Flask</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JavaScript basics</span></div></div>
+  </div>
+  <p class="legend"><span class="pills"><span>Studied</span><span class="learn">Learning now</span></span> I only list what I've actually studied.</p>
+</div></section>
 
+<section id="labs"><div class="wrap">
+  <p class="eyebrow">Lab notes</p>
+  <h2>Networking &amp; cloud, <em>in practice.</em></h2>
+  <div class="tabs" id="tabs">
+    <button class="on" data-t="ospf">OSPF</button><button data-t="nat">NAT</button><button data-t="dhcp">DHCP Relay</button><button data-t="sub">Subnetting</button><button data-t="aws">AWS 3-Tier</button><button data-t="bash">Linux / Bash</button><button data-t="git">Git</button>
+  </div>
 
-    <script>
-        function copyLink() {
-            const link = window.location.href;
-        
-          navigator.clipboard.writeText(link)
-            .then(() => {
-              alert("Link copied!");
-            })
-            .catch(err => {
-              console.error("Error copying link: ", err);
-            });
-        }
+  <div class="pane on" id="p-ospf">
+    <div><h3>Multi-router OSPF</h3><p class="why">Maintaining static routes between many routers doesn't scale. OSPF lets routers learn routes from each other automatically.</p><ul><li>Same area, matching network statements</li><li>Passive interface on the LAN side</li><li>Verify: neighbor state is FULL</li></ul></div>
+    <div class="code"><div class="h"><span>R1 · config + verify</span><button data-copy>copy</button></div><pre><span class="k">router ospf</span> 1
+ router-id 1.1.1.1
+ network 10.0.12.0 0.0.0.3 area 0
+ network 192.168.10.0 0.0.0.255 area 0
+ passive-interface g0/0
 
-        function sharePage() {
-            if (navigator.share) {
-                navigator.share({
-                title: 'Saurabh Portfolio',
-                text: 'Check out my portfolio',
-                url: window.location.href
-                })
-                .then(() => console.log('Shared successfully'))
-                .catch((error) => console.log('Error sharing', error));
-            } else {
-                alert("Sharing not supported in this browser");
-            }
-        }
-        </script>
-    
+<span class="cm"># verify</span>
+R1# show ip ospf neighbor
+R1# show ip route ospf</pre></div>
+  </div>
+
+  <div class="pane" id="p-nat">
+    <div><h3>PAT (NAT overload)</h3><p class="why">Give a whole private LAN internet access through one public IP. PAT uses port numbers to keep every conversation separate.</p><ul><li>Mark inside and outside interfaces</li><li>An ACL decides who gets translated</li><li>Verify with the translations table</li></ul></div>
+    <div class="code"><div class="h"><span>Edge router · PAT</span><button data-copy>copy</button></div><pre><span class="k">interface</span> g0/0
+ ip nat inside
+<span class="k">interface</span> g0/1
+ ip nat outside
+access-list 1 permit 192.168.10.0 0.0.0.255
+<span class="k">ip nat inside source list</span> 1 interface g0/1 overload
+
+<span class="cm"># verify</span>
+R1# show ip nat translations</pre></div>
+  </div>
+
+  <div class="pane" id="p-dhcp">
+    <div><h3>DHCP relay</h3><p class="why">DHCP discovers use broadcast, and routers don't forward broadcasts. A helper address turns it into a unicast to the real server.</p><ul><li>DHCP server sits in a different subnet</li><li>Helper address goes on the client-facing interface</li></ul></div>
+    <div class="code"><div class="h"><span>Router · relay + server pool</span><button data-copy>copy</button></div><pre><span class="cm"># gateway for the client LAN</span>
+<span class="k">interface</span> g0/0
+ ip address 192.168.10.1 255.255.255.0
+ <span class="k">ip helper-address</span> 10.0.12.2
+
+<span class="cm"># DHCP server router</span>
+ip dhcp excluded-address 192.168.10.1 192.168.10.10
+<span class="k">ip dhcp pool</span> LAN10
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.1</pre></div>
+  </div>
+
+  <div class="pane" id="p-sub">
+    <div><h3>Subnetting, the quick way</h3><p class="why">Take host 192.168.10.70/26. Block size is 256 − 192 = 64, so subnets start at 0, 64, 128 and 192.</p><ul><li>/26 = 255.255.255.192</li><li>62 usable hosts per subnet</li></ul></div>
+    <div class="code"><div class="h"><span>192.168.10.70/26</span><button data-copy>copy</button></div><pre>Mask       : 255.255.255.192
+Block size : 64
+Network    : 192.168.10.<span class="gr">64</span>
+First host : 192.168.10.65
+Last host  : 192.168.10.126
+Broadcast  : 192.168.10.<span class="gr">127</span></pre></div>
+  </div>
+
+  <div class="pane" id="p-aws">
+    <div><h3>EC2 + ALB + ASG + RDS</h3><p class="why">A standard highly available web setup: traffic enters through the load balancer, instances scale on demand, and the database stays private.</p><ul><li>Spread across two Availability Zones</li><li>IAM role on EC2, no hard-coded keys</li><li>S3 for static files</li></ul></div>
+    <div class="code"><div class="h"><span>architecture flow</span></div>
+      <div class="flow"><div>👤 Users</div><i>↓</i><div><b>ALB</b> · public subnets (2 AZ)</div><i>↓</i><div><b>Auto Scaling Group</b> · EC2 in private subnets</div><i>↓</i><div><b>RDS</b> · private DB subnets (Multi-AZ)</div><div><b>S3</b> static assets · <b>IAM</b> roles · <b>Lambda</b> for events</div></div></div>
+  </div>
+
+  <div class="pane" id="p-bash">
+    <div><h3>Linux / Bash toolkit</h3><p class="why">Everyday commands: permissions, process checks, log searching and a simple backup.</p></div>
+    <div class="code"><div class="h"><span>daily-toolkit.sh</span><button data-copy>copy</button></div><pre><span class="cm"># permissions</span>
+chmod 640 app.conf &amp;&amp; chown ubuntu:ubuntu app.conf
+<span class="cm"># processes &amp; ports</span>
+ps aux | grep nginx ; ss -tulpn
+<span class="cm"># errors in logs</span>
+grep -i "error" /var/log/syslog | tail -20
+<span class="cm"># simple backup</span>
+tar -czf backup_$(date +%F).tar.gz ~/projects</pre></div>
+  </div>
+
+  <div class="pane" id="p-git">
+    <div><h3>Git workflow</h3><p class="why">Work on a feature branch, commit in small steps, push, then merge after review.</p></div>
+    <div class="code"><div class="h"><span>git flow</span><button data-copy>copy</button></div><pre>git checkout -b feature/login
+git add . &amp;&amp; git commit -m "Add login form"
+git push -u origin feature/login
+<span class="cm"># after review</span>
+git checkout main &amp;&amp; git pull
+git merge feature/login</pre></div>
+  </div>
+  <p class="disc">These are study-reference configs. My own lab outputs and screenshots will replace them as I publish them.</p>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <p class="eyebrow">Projects</p>
+  <h2>Things I've <em>built.</em></h2>
+  <div class="grid rv">
+    <article class="card proj"><span class="badge">Priority</span><h3>AWS Cloud Deployment</h3><p>EC2 instance setup on an Ubuntu server, SSH access, security groups and a basic deployment.</p><div class="stack">AWS EC2 · Ubuntu · SSH</div><a href="https://github.com/saurabhpandey-dev" target="_blank" rel="noopener">GitHub →</a></article>
+    <article class="card proj"><span class="badge">Practice</span><h3>Linux Administration</h3><p>Commands, users, permissions, process and file management, plus Bash scripts.</p><div class="stack">Linux · Bash · Ubuntu</div><a href="https://github.com/saurabhpandey-dev" target="_blank" rel="noopener">GitHub →</a></article>
+    <article class="card proj"><span class="badge warm">Ongoing</span><h3>Personal Process Navigator</h3><p>MCA team project with document management and AI-assisted document validation.</p><div class="stack">Flask · SQLite · AI</div><a href="https://github.com/saurabhpandey-dev" target="_blank" rel="noopener">GitHub →</a></article>
+    <article class="card proj"><span class="badge">Done</span><h3>Python Email Simulator</h3><p>Email simulation built to practise Python OOP concepts.</p><div class="stack">Python · OOP</div><a href="https://github.com/saurabhpandey-dev/email-simulator-python" target="_blank" rel="noopener">email-simulator-python →</a></article>
+    <article class="card proj"><span class="badge">Done</span><h3>Portfolio Landing Page</h3><p>This very site, built with plain HTML, CSS and JavaScript.</p><div class="stack">HTML · CSS · JS</div><a href="https://github.com/saurabhpandey-dev/Portfolio_Landing_Page" target="_blank" rel="noopener">Portfolio_Landing_Page →</a></article>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <p class="eyebrow">Journey</p>
+  <h2>Where I've been, <em>where I'm going.</em></h2>
+  <div class="two rv">
+    <div>
+      <h3 class="sub">Experience</h3>
+      <div class="tl">
+        <div class="it"><small>May 2023 – Aug 2025</small><h4>Lab In-Charge &amp; Instructor</h4><p class="org">Globus Institute of IT and Management, Mirzapur</p>
+          <ul><li>Trained beginner and intermediate students in basic Python.</li><li>Managed lab operations, keeping software and hardware available for hands-on learning.</li><li>Guided students through practical projects in web development, programming and database management.</li></ul></div>
+      </div>
+    </div>
+    <div>
+      <h3 class="sub">Education</h3>
+      <div class="tl">
+        <div class="it"><small>Aug 2025 – Present</small><h4>MCA (2nd year)</h4><p class="org">Kashi Institute of Technology, Varanasi · AKTU</p></div>
+        <div class="it"><small>july 2021 – June 2024</small><h4>BCA</h4><p class="org">Integral University, Lucknow</p></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sub" style="margin-top:44px">Certifications</h3>
+  <div class="grid rv">
+    <div class="card"><h4>Introduction to Networking</h4><p class="org">NVIDIA (via Coursera)<br>May 29, 2024</p></div>
+    <div class="card"><h4>CCNA 200-301 Network Fundamentals</h4><p class="org">Simplilearn<br>September 15, 2024</p></div>
+  </div>
+  <p class="note"><a href="https://www.linkedin.com/in/saurabh-g-pandey/" target="_blank" rel="noopener">Verify on LinkedIn →</a></p>
+
+  <h3 class="sub" style="margin-top:44px">Learning path</h3>
+  <div class="path rv">
+    <div class="step done"><b>Networking</b><span>CCNA ✓</span></div>
+    <div class="step done"><b>Linux · Bash · Git</b><span>studied ✓</span></div>
+    <div class="step done"><b>AWS core</b><span>studied ✓</span></div>
+    <div class="step run"><b>Docker</b><span>in progress</span></div>
+    <div class="step wait"><b>DevOps</b><span>up next</span></div>
+  </div>
+  <h3 class="sub" style="margin-top:34px">Next targets</h3>
+  <ul class="targets rv"><li>Docker basics: images, containers, Dockerfile</li><li>AWS hands-on: VPC + ALB + ASG lab</li><li>Packet Tracer multi-router topology on GitHub</li><li>Bash backup script with cron</li></ul>
+</div></section>
+
+<section id="github"><div class="wrap">
+  <p class="eyebrow">GitHub</p>
+  <h2>Open <em>repositories.</em></h2>
+  <div id="repos" class="grid rv"><div class="card"><p class="org">Loading repositories…</p></div></div>
+  <!-- <img id="chart" alt="GitHub contribution graph" src="https://ghchart.rshah.org/22d3ee/saurabhpandey-dev" onerror="this.remove()"> -->
+  <p class="note"><a href="https://github.com/saurabhpandey-dev" target="_blank" rel="noopener">github.com/saurabhpandey-dev →</a></p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact rv">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's <em>connect.</em></h2>
+    <p>Internship, collaboration, or just a chat about cloud and networking, I'd love to hear from you.</p>
+    <div class="btns center">
+      <a class="btn solid" href="mailto:sp8355063538@gmail.com">✉ Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/saurabh-g-pandey/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/saurabhpandey-dev" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://wa.me/918355063538" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="btn ghost" onclick="copyLink()">Copy link</button>
+    </div>
+  </div>
+</div></section>
+
+<footer><p class="quote">"Learning by building. Growing by experimenting."</p><small>© <span id="yr"></span> Saurabh G. Pandey</small></footer>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
 </body>
 </html>

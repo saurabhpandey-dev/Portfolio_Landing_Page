@@ -1,71 +1,24 @@
-# 🚀 Saurabh Pandey - Portfolio Landing Page
+# Saurabh G. Pandey - Portfolio
 
-A clean and modern personal portfolio landing page to showcase my profile, social links, and contact details.
+Live: https://saurabhgpandey.netlify.app
 
-## 🔗 Live Demo
+Personal portfolio: AWS, CCNA networking, Linux, Git and DevOps journey.
 
-👉 https://saurabhgpandey.netlify.app
+## Structure
 
----
-
-## 📌 Features
-
-* 📱 Responsive design
-* 📞 One-click call & email
-* 💬 WhatsApp integration
-* 🔗 Social media links
-* 📋 Copy link & share option
-* 🎨 Clean UI with modern design
-
----
-
-## 🛠️ Tech Stack
-
-* HTML5
-* CSS3
-* JavaScript
-
----
-
-## 📂 Folder Structure
-
-project/
-│
+portfolio/
 ├── index.html
 ├── style.css
+├── script.js
 └── assets/
-    ├── profile.jpg
-    ├── whatsapp.png
-    ├── gmail.png
-    ├── phone-call.png
-    └── other icons
+    └── pro_file.png
 
----
+## Run locally
 
-## 🚀 Getting Started
+Open `index.html` in a browser.
 
-Clone the repository:
+## Contact
 
-git clone https://github.com/yourusername/saurabhpandey-backend.git
-
-Open `index.html` in your browser.
-
----
-
-## 📬 Contact
-
-* 📧 Email: [sp8355063538@gmail.com](mailto:sp8355063538@gmail.com)
-* 📱 Phone: +91 8355063538
-
----
-
-## 💡 About Me
-
-Aspiring Software Developer passionate about building clean and simple web experiences.
-Currently open to internship opportunities 🚀
-
----
-
-## ⭐ Support
-
-If you like this project, give it a ⭐ on GitHub!
+- Email: sp8355063538@gmail.com
+- LinkedIn: https://www.linkedin.com/in/saurabh-g-pandey/
+- GitHub: https://github.com/saurabhpandey-dev
